@@ -1,0 +1,21 @@
+.cart { margin-top: var(--section); }
+.cart > p { margin-bottom: var(--gap); }
+.columns { display: grid; grid-template-columns: 780fr 548fr; align-items: start; gap: var(--gap); }
+.items { display: grid; gap: 16px; min-width: 0; }
+.details { padding: var(--gap); min-width: 0; border-radius: 12px; background: var(--panel); }
+.details h2, .modal h2 { font-size: var(--large); margin-bottom: 24px; }
+.details p { color: var(--gray); font-size: var(--large); }
+.total { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; margin-bottom: var(--gap); }
+.total strong { color: var(--ink); font-size: clamp(32px, 4.4vw, 64px); overflow-wrap: anywhere; }
+.modal { background: var(--green); color: white; margin: auto; padding: var(--gap) clamp(48px, 6vw, 84px) var(--gap) var(--gap); border: none; border-radius: 12px; width: min(548px, 94%); }
+.modal::backdrop { background: #0008; }
+.modal p + p { margin-top: 16px; }
+.modal button { position: absolute; top: 16px; right: 16px; line-height: 1; font-size: 36px; }
+@media (max-width: 850px) {
+  .columns { grid-template-columns: 1fr; }
+  .modal h2 { font-size: clamp(18px, 5vw, 32px); }
+}
+@media (max-width: 590px) {
+  .cart h1 { width: 100%; }
+  .cart h1 + a::before { display: none; }
+}
