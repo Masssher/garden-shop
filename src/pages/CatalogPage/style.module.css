@@ -1,0 +1,13 @@
+.filters { display: flex; flex-wrap: wrap; gap: 20px var(--section); margin-block: var(--section); font-weight: 600; }
+.range, .filters label { display: flex; gap: 16px; align-items: center; }
+.filters input, .filters select { background-color: white; border: var(--line); border-radius: 6px; height: 36px; font-size: 16px; font-weight: 500; padding: 0 14px; }
+.filters select { width: 200px; }
+.range input { width: clamp(78px, 21vw, 112px); }
+.filters input[type=checkbox] { width: 36px; margin: 0; accent-color: var(--green); appearance: none; }
+.filters input:checked { background: var(--green); border-color: var(--green); }
+.filters input:checked::before { content: ''; display: block; width: 8px; height: 18px; border: solid white; border-width: 0 3px 3px 0; transform: translate(-3px, -2px) rotate(45deg); }
+.filters button, .link { font-size: 16px; text-decoration: underline; }
+@media(max-width: 650px) {
+  .range, .filters label { gap: 12px; }
+  .range input { padding-inline: 8px; }
+}
