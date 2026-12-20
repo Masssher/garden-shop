@@ -1,0 +1,4 @@
+.missing { text-align: center; margin-top: var(--block); }
+.missing div { display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: min(37vw, 260px); color: var(--green); line-height: 1; margin-bottom: var(--gap); }
+.missing img { width: .95em; margin-inline: -.08em; }
+.missing p { max-width: 690px; margin: 16px auto var(--gap); color: #777; }
