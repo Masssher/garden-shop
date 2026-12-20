@@ -1,0 +1,6 @@
+.categories a { text-align: center; }
+.categories img { width: 100%; aspect-ratio: 316 / 350; object-fit: cover; border-radius: 12px; margin-bottom: 16px; }
+.categories a:hover { color: var(--green); }
+@media (min-width: 761px) and (max-width: 1050px) {
+  .categories { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
