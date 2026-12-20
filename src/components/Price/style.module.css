@@ -1,0 +1,12 @@
+.price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px min(1.15vw, 16px); }
+.price strong { font-size: var(--large); line-height: 1.1; font-weight: 600; }
+.price del { color: var(--gray); font-weight: 500; }
+.detail { gap: 12px var(--gap); }
+.detail strong { font-size: clamp(40px, 4.5vw, 64px); font-weight: 700; }
+.detail del { font-size: var(--large); }
+.detail span { font-size: 1rem; font-weight: 600; background: var(--green); color: white; border-radius: 6px; padding: 4px 8px; align-self: flex-start; }
+@media (max-width: 680px) {
+  .price { column-gap: 8px; }
+  .price:not(.detail) strong { font-size: clamp(18px, 4.6vw, 26px); }
+  .price:not(.detail) del { font-size: 14px; }
+}
