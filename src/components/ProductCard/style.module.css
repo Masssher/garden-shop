@@ -1,0 +1,16 @@
+.card { min-width: 0; border: var(--line); border-radius: 12px; overflow: hidden; }
+.photo { position: relative; border-bottom: var(--line); }
+.photo img { width: 100%; aspect-ratio: 316 / 284; object-fit: cover; }
+.photo span { position: absolute; top: 16px; right: 16px; background: var(--green); color: white; border-radius: 6px; padding: 4px 8px; font-weight: 600; pointer-events: none; }
+.photo button { position: absolute; inset: auto 5% 16px; transition: opacity .15s, background .15s; }
+.info { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 20px var(--gap) var(--gap); }
+.info a { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.info a:hover { color: var(--green); }
+@media (hover: hover) and (pointer: fine) and (min-width: 761px) {
+  .card:not(:hover):not(:focus-within) .photo button:enabled { opacity: 0; }
+}
+@media (max-width: 760px) {
+  .photo span { top: 8px; right: 8px; font-size: 14px; }
+  .photo button { position: static; width: calc(100% - 16px); margin: 8px; font-size: 14px; padding: 6px; min-height: 40px; }
+  .info { padding: 12px; gap: 8px; }
+}
