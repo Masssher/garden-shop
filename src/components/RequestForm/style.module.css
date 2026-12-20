@@ -1,0 +1,15 @@
+.form { display: grid; gap: 16px; }
+.form input { width: 100%; border: var(--line); border-radius: 6px; background: white; padding: 0 var(--gap); height: 58px; }
+.form input[aria-invalid=true] { border-color: #ac2222; }
+.form small { display: block; margin-top: 6px; font-size: 15px; color: #ac2222; }
+.form button { margin-top: 16px; }
+.offer input, .offer input[aria-invalid=true] { color: white; background: transparent; border-color: white; }
+.offer input::placeholder, .offer small { color: white; }
+.offer input:focus-visible { outline-color: white; }
+.offer button { background: white; color: var(--ink); }
+.offer button:enabled:hover { background: var(--ink); color: white; }
+@media (max-width: 700px) {
+  .form { gap: 12px; }
+  .form input { height: 48px; }
+  .form button { margin-top: 6px; }
+}
