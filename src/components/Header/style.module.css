@@ -1,0 +1,19 @@
+.header { border-bottom: var(--line); position: relative; z-index: 3; background: white; }
+.row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; height: clamp(90px, 8.9vw, 128px); }
+.row > a { width: fit-content; }
+.row a:hover { color: var(--green); }
+.row nav { display: flex; gap: var(--gap); }
+.bag { justify-self: end; position: relative; }
+.bag svg { width: 48px; }
+.bag span { position: absolute; left: -3px; top: 7px; background: var(--green); color: white; font-size: 12px; text-align: center; padding: 0 4px; line-height: 26px; min-width: 26px; border-radius: 20px; }
+.menu { display: none; }
+@media (max-width: 700px) {
+  .row { grid-template-columns: 1fr auto auto; height: 78px; gap: 20px; }
+  .logo { width: 50px; height: auto; }
+  .bag svg { width: 36px; }
+  .bag span { line-height: 21px; min-width: 21px; font-size: 11px; }
+  .menu { display: block; width: 32px; }
+  .row nav { display: none; }
+  .row nav.open { display: grid; position: absolute; inset: 100% 0 auto; padding: 20px var(--gutter) 28px; background: white; border-block: var(--line); box-shadow: 0 14px 22px #0001; }
+  .row nav a { padding-block: 4px; }
+}
