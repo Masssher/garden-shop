@@ -1,0 +1,25 @@
+<svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="body" cx=".55" cy=".27" r=".8">
+      <stop stop-color="#e7ed62"/><stop offset=".47" stop-color="#85b532"/><stop offset=".85" stop-color="#396417"/><stop offset="1" stop-color="#183811"/>
+    </radialGradient>
+    <g id="star" stroke="#ffeb89" stroke-width="1.4" stroke-linecap="round">
+      <path d="M-10-8L10 8M-9 9L9-9M-3-14L3 14M-13 3L13-3"/>
+      <circle r="3" fill="#e7bd5b"/>
+    </g>
+    <g id="spine">
+      <path fill="none" stroke="#244b0c" stroke-opacity=".53" stroke-width="5" d="M0 0Q16-61 0-106"/>
+      <use href="#star" y="-99"/><use href="#star" y="-78"/><use href="#star" y="-54"/><use href="#star" y="-33"/>
+    </g>
+    <g id="quarter">
+      <use href="#spine"/><use href="#spine" transform="rotate(18)"/><use href="#spine" transform="rotate(36)"/>
+      <use href="#spine" transform="rotate(54)"/><use href="#spine" transform="rotate(72)"/>
+    </g>
+  </defs>
+  <g transform="translate(120 120)">
+    <circle r="106" fill="url(#body)"/>
+    <use href="#quarter"/><use href="#quarter" transform="rotate(90)"/>
+    <use href="#quarter" transform="rotate(180)"/><use href="#quarter" transform="rotate(270)"/>
+    <circle r="22" fill="#efd270"/><use href="#star" transform="scale(2)"/>
+  </g>
+</svg>
