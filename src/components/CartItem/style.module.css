@@ -1,0 +1,13 @@
+.item { border: var(--line); border-radius: 12px; display: grid; grid-template-columns: 25% minmax(0, 1fr); overflow: hidden; }
+.item img { width: 100%; height: 100%; max-height: 230px; object-fit: cover; border-right: var(--line); }
+.content { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap); padding: var(--gap); }
+.title, .row { display: flex; align-items: center; gap: 16px; }
+.title a { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.title button { line-height: 1; margin-left: auto; font-size: 26px; min-width: 28px; }
+.title a:hover, .title button:hover { color: var(--green); }
+.row { flex-wrap: wrap; gap: 12px var(--gap); }
+@media(max-width: 520px) {
+  .content { padding: 12px; gap: 12px; }
+  .title { gap: 4px; }
+  .title a { white-space: normal; overflow-wrap: anywhere; }
+}
