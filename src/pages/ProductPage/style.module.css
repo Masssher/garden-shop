@@ -1,0 +1,15 @@
+.detail { display: grid; grid-template-columns: 780fr 548fr; gap: var(--gap); align-items: start; }
+.detail > img { width: 100%; max-height: 580px; object-fit: contain; border-radius: 12px; }
+.info { display: grid; gap: var(--gap); min-width: 0; }
+.info h1 { font-size: var(--large); }
+.purchase { display: flex; flex-wrap: wrap; gap: var(--gap); }
+.purchase > button { flex: 1; white-space: nowrap; }
+.description { font-size: 16px; line-height: 1.45; font-weight: 400; }
+.description h3 { font-size: 1rem; }
+.description p { margin-block: 16px; }
+.description button { text-decoration: underline; font-weight: 500; }
+@media (max-width: 760px) {
+  .detail { grid-template-columns: 1fr; gap: 28px; }
+  .detail > img { max-height: 50vh; }
+  .purchase > button { padding-inline: 12px; }
+}
