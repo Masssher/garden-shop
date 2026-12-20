@@ -1,0 +1,2 @@
+.content { min-height: 30vh; }
+.status { padding: var(--block) var(--gutter); display: grid; gap: 24px; justify-items: center; text-align: center; }
